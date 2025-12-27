@@ -1,0 +1,8 @@
+
+{
+  "name": "BioGuard Hospital Command Center",
+  "description": "A high-security, hospital-controlled monitoring dashboard for real-time implantable biosensor data tracking, emergency detection, and medical response coordination.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
